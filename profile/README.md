@@ -23,4 +23,4 @@ Astro · Next.js · TypeScript · Vercel
 
 ### Work with us
 
-Have a project in mind? Write to [mavpy.studio@gmail.com](mailto:mavpy.studio@gmail.com) and tell us about it.
+Have a project in mind? Write to [hello@mavpy.dev](mailto:hello@mavpy.dev) and tell us about it.
