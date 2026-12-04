@@ -5,8 +5,8 @@
 <h3 align="center">A small studio for design and development.</h3>
 
 <p align="center">
-  <a href="https://mavpy-site.vercel.app/">Website</a> ·
-  <a href="mailto:mavpy.studio@gmail.com">mavpy.studio@gmail.com</a>
+  <a href="https://mavpy.dev/">mavpy.dev</a> ·
+  <a href="mailto:hello@mavpy.dev">hello@mavpy.dev</a>
 </p>
 
 ---
